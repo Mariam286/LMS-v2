@@ -1,8 +1,6 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-
-// https://vitejs.dev/config/
 export default defineConfig({
+  base: "/LMS-v2/",
   plugins: [react()],
-  base: '/LMS-v1/',   // 👈 VERY IMPORTANT — use your repo name here
-})
+});
